@@ -122,13 +122,13 @@ An artificial intelligence-based application that interprets food order instruct
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 <a href="https://github.com/gabrielladiogenes/feedlab">
   <img src="https://raw.githubusercontent.com/gabrielladiogenes/feedlab/main/feedlab-cover.png" width="100%" alt="Feedlab project cover">
 </a>
 
-<p><strong>Feedlab</strong></p>
+<h2>Feedlab</h2>
 
 <strong>Your creative planning space.</strong>
 
@@ -144,7 +144,7 @@ A visual workspace for social media planning that helps you organize ideas, plan
 <strong>Pro</strong> · An application for professionals who manage content across multiple social networks and need to track their calendar, production, and deadlines. <strong>In development.</strong>
 </p>
 
-<strong>Technologies Used in Pro</strong>
+<strong>Technologies Used</strong>
 
 <p>
 <img src="https://skillicons.dev/icons?i=vscode" width="32" height="32" alt="VS Code" title="VS Code">
@@ -167,7 +167,6 @@ A visual workspace for social media planning that helps you organize ideas, plan
 <br>
 
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -224,7 +223,7 @@ Power BI · Excel
 &nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" width="42" height="42" alt="Google Colab" title="Google Colab">
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/make" height="42" width="42" alt="Make" title="Make">
+<img src="https://cdn.simpleicons.org/make" width="42" height="42" alt="Make" title="Make">
 </p>
 
 GitHub · VS Code · Google Colab · Make
