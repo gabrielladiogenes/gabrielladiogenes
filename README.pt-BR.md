@@ -70,7 +70,6 @@ Python · Gradio · OpenStreetMap · Nominatim API · Google Maps / Street View 
 
 <a href="https://github.com/gabrielladiogenes/LOC-VIEW-AI">Ver repositório</a>
 &nbsp;·&nbsp;
-<a href="https://loc-view-ai.onrender.com">Demonstração online</a>
 
 <br>
 
