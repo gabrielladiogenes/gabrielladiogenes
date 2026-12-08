@@ -138,11 +138,11 @@ Aplicação baseada em inteligência artificial que interpreta instruções de p
 <strong>Seu espaço de planejamento criativo.</strong>
 
 <p>
-Um espaço visual de planejamento para redes sociais que te ajuda a organizar ideias, planejar publicações e acompanhar a produção. Reúna referências, visualize o feed e saiba o que falta para cada conteúdo ficar pronto.
+Um espaço de planejamento para Instagram e Tiktok que ajuda a organizar ideias, planejar publicações e acompanhar a produção. Reúna referências, visualize o feed e saiba o que falta para cada conteúdo ficar pronto.
 </p>
 
 <p>
-<strong>Creators</strong> · Template para uso pessoal, pensado para quem quer organizar e planejar o próprio conteúdo. Em processo de publicação no <strong>Notion Marketplace</strong>.
+<strong>Creators</strong> · Template para uso pessoal, pensado para quem quer organizar e planejar o próprio conteúdo. publicação no <strong>Notion Marketplace</strong>.
 </p>
 
 <p>
