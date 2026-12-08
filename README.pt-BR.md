@@ -1,16 +1,12 @@
-
 <div align="right">
 
 [English](./README.md) &nbsp;·&nbsp; **Português**
 
 </div>
 
-
 <h1>Ana Gabriella Diógenes</h1>
 
-
-
-<p><strong>Business Intelligence & Analytics</strong></p>
+<p><strong>Business Intelligence &amp; Analytics</strong></p>
 
 Brasil · Universidade de Fortaleza (UNIFOR)
 
@@ -33,7 +29,7 @@ Com pensamento analítico, visão estratégica e tecnologia, busco identificar o
 <td width="50%" valign="top">
 
 <a href="https://github.com/gabrielladiogenes/LOC-VIEW-AI">
-<img src="https://raw.githubusercontent.com/gabrielladiogenes/LOC-VIEW-AI/main/locview-cover.png" width="100%" alt="Capa do projeto LOC VIEW">
+  <img src="https://raw.githubusercontent.com/gabrielladiogenes/LOC-VIEW-AI/main/locview-cover.png" width="100%" alt="Capa do projeto LOC VIEW">
 </a>
 
 <p><strong>LOC VIEW</strong></p>
@@ -58,9 +54,7 @@ Aplicação de validação de endereços e geolocalização que processa dados d
 <img src="https://raw.githubusercontent.com/gabrielladiogenes/gabrielladiogenes/main/assets/render-logo.svg" width="32" height="32" alt="Render" title="Render">
 </p>
 
-<p>
-Python · Gradio · OpenStreetMap · Nominatim API · Google Maps / Street View · Google Colab · Render
-</p>
+<p>Python · Gradio · OpenStreetMap · Nominatim API · Google Maps / Street View · Google Colab · Render</p>
 
 <p>
 <strong>Principais competências:</strong> Interpretação e validação de endereços, geolocalização, integração com APIs, validação de entradas, tratamento de erros e testes funcionais.
@@ -69,7 +63,6 @@ Python · Gradio · OpenStreetMap · Nominatim API · Google Maps / Street View 
 <p><strong>Status:</strong> Publicado</p>
 
 <a href="https://github.com/gabrielladiogenes/LOC-VIEW-AI">Ver repositório</a>
-&nbsp;·&nbsp;
 
 <br>
 
@@ -77,7 +70,7 @@ Python · Gradio · OpenStreetMap · Nominatim API · Google Maps / Street View 
 <td width="50%" valign="top">
 
 <a href="https://github.com/gabrielladiogenes/safe-food-ai">
-<img src="https://raw.githubusercontent.com/gabrielladiogenes/safe-food-ai/main/public/images/1.jpg" width="100%" alt="Logo do projeto SAFE FOOD AI">
+  <img src="https://raw.githubusercontent.com/gabrielladiogenes/safe-food-ai/main/public/images/1.jpg" width="100%" alt="Logo do projeto SAFE FOOD AI">
 </a>
 
 <p><strong>SAFE FOOD AI</strong></p>
@@ -108,9 +101,7 @@ Aplicação baseada em inteligência artificial que interpreta instruções de p
 </picture>
 </p>
 
-<p>
-Next.js · React · TypeScript · Tailwind CSS · Gemini · Make · Integração com WhatsApp · Vercel
-</p>
+<p>Next.js · React · TypeScript · Tailwind CSS · Gemini · Make · Integração com WhatsApp · Vercel</p>
 
 <p>
 <strong>Principais competências:</strong> Integração de IA generativa, engenharia de prompts contextualizada, automação de fluxos, processamento de instruções alimentares, tratamento de incertezas e testes funcionais.
@@ -125,6 +116,58 @@ Next.js · React · TypeScript · Tailwind CSS · Gemini · Make · Integração
 <a href="https://github.com/gabrielladiogenes/safe-food-ai">Ver repositório</a>
 &nbsp;·&nbsp;
 <a href="https://safe-food-ai-mu.vercel.app/demo">Demonstração online</a>
+
+<br>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+<p align="center">
+<a href="https://github.com/gabrielladiogenes/feedlab">
+  <img src="https://raw.githubusercontent.com/gabrielladiogenes/feedlab/main/feedlab-cover.png" width="100%" alt="Capa do projeto Feedlab">
+</a>
+</p>
+
+<h3>Feedlab</h3>
+
+<strong>Seu espaço de planejamento criativo.</strong>
+
+<p>
+Um espaço visual de planejamento para redes sociais que te ajuda a organizar ideias, planejar publicações e acompanhar a produção. Reúna referências, visualize o feed e saiba o que falta para cada conteúdo ficar pronto.
+</p>
+
+<p>
+<strong>Creators</strong> · Template para uso pessoal, pensado para quem quer organizar e planejar o próprio conteúdo. Em processo de publicação no <strong>Notion Marketplace</strong>.
+</p>
+
+<p>
+<strong>Pro</strong> · Aplicação para profissionais que gerenciam conteúdo em mais de uma rede social e precisam acompanhar calendário, produção e prazos. <strong>Em desenvolvimento.</strong>
+</p>
+
+<strong>Tecnologias utilizadas</strong>
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode" width="32" height="32" alt="VS Code" title="VS Code">
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nextjs" width="32" height="32" alt="Next.js" title="Next.js">
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=react" width="32" height="32" alt="React" title="React">
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ts" width="32" height="32" alt="TypeScript" title="TypeScript">
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=tailwind" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS">
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="32" height="32" alt="Playwright" title="Playwright">
+</p>
+
+<p>VS Code · Next.js · React · TypeScript · Tailwind CSS · Playwright</p>
+
+<a href="https://github.com/gabrielladiogenes/feedlab">Ver repositório</a>
 
 <br>
 
@@ -185,7 +228,7 @@ Power BI · Excel
 &nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" width="42" height="42" alt="Google Colab" title="Google Colab">
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/make" width="42" height="42" alt="Make" title="Make">
+<img src="https://cdn.simpleicons.org/make" height="42" width="42" alt="Make" title="Make">
 </p>
 
 GitHub · VS Code · Google Colab · Make
