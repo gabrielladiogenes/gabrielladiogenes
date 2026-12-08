@@ -138,7 +138,7 @@ An artificial intelligence-based application that interprets food order instruct
 <strong>Your creative planning space.</strong>
 
 <p>
-A visual workspace for social media planning that helps you organize ideas, plan posts, and track content production. Collect references, preview your feed, and see what each post still needs before it is ready to go live.
+Designed to make content planning more intuitive, functional, and strategic, FEEDLAB allows you to organize posts for Instagram and TikTok, preview your feed layout, gather references, store ideas and link them to content in production, track every stage of the creative process, and generate reports, all in one place.
 </p>
 
 <p>
