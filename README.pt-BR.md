@@ -137,9 +137,7 @@ Aplicação baseada em inteligência artificial que interpreta instruções de p
 
 <strong>Seu espaço de planejamento criativo.</strong>
 
-<p>
-Um espaço de planejamento para Instagram e Tiktok que ajuda a organizar ideias, planejar publicações e acompanhar a produção. Reúna referências, visualize o feed e saiba o que falta para cada conteúdo ficar pronto.
-</p>
+Projetado para tornar o planejamento de conteúdo mais intuitivo, funcional e estratégico, o FEEDLAB permite organizar publicações para Instagram e TikTok, simular a composição do feed, reunir referências, armazenar ideias e vinculá-las aos conteúdos em produção, acompanhar cada etapa do processo criativo e gerar relatórios, tudo em um único espaço.
 
 <p>
 <strong>Creators</strong> · Template para uso pessoal, pensado para quem quer organizar e planejar o próprio conteúdo. publicação no <strong>Notion Marketplace</strong>.
