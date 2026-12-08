@@ -1,8 +1,7 @@
- 
 <div align="right">
 
 **English** &nbsp;·&nbsp; [Português](./README.pt-BR.md)
- 
+
 </div>
 
 <h1>Ana Gabriella Diógenes</h1>
@@ -66,8 +65,6 @@ Python · Gradio · OpenStreetMap · Nominatim API · Google Maps / Street View 
 <p><strong>Status:</strong> Published</p>
 
 <a href="https://github.com/gabrielladiogenes/LOC-VIEW-AI">View Repository</a>
-&nbsp;·&nbsp;
-<a href="https://loc-view-ai.onrender.com">Live Demo</a>
 
 <br>
 
@@ -183,7 +180,7 @@ Power BI · Excel
 &nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg" width="42" height="42" alt="Google Colab" title="Google Colab">
 &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/make" width="42" height="42" alt="Make" title="Make">
+<img src="https://cdn.simpleicons.org/make" height="42" width="42" alt="Make" title="Make">
 </p>
 
 GitHub · VS Code · Google Colab · Make
