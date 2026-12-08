@@ -121,12 +121,17 @@ An artificial intelligence-based application that interprets food order instruct
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
+</table>
 
+<table>
+<tr>
+<td width="100%" valign="top">
+
+<p align="center">
 <a href="https://github.com/gabrielladiogenes/feedlab">
   <img src="https://raw.githubusercontent.com/gabrielladiogenes/feedlab/main/feedlab-cover.png" width="100%" alt="Feedlab project cover">
 </a>
+</p>
 
 <h2>Feedlab</h2>
 
