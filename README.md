@@ -133,7 +133,7 @@ An artificial intelligence-based application that interprets food order instruct
 </a>
 </p>
 
-<h2>Feedlab</h2>
+<h3>Feedlab</h3>
 
 <strong>Your creative planning space.</strong>
 
